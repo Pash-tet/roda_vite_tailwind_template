@@ -1,0 +1,139 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    ast (2.4.3)
+    better_errors (2.10.1)
+      erubi (>= 1.0.0)
+      rack (>= 0.9.0)
+      rouge (>= 1.0.0)
+    bigdecimal (3.2.3)
+    byebug (11.1.3)
+    coderay (1.1.3)
+    concurrent-ruby (1.3.5)
+    config (5.5.1)
+      deep_merge (~> 1.2, >= 1.2.1)
+    deep_merge (1.2.2)
+    dry-cli (1.2.0)
+    erubi (1.13.1)
+    faker (3.4.2)
+      i18n (>= 1.8.11, < 2)
+    ffi (1.17.0)
+    ffi (1.17.0-x86_64-darwin)
+    freezolite (0.5.0)
+      require-hooks (~> 0.2)
+    hot_reloader (0.10.0)
+      listen (~> 3.7)
+      zeitwerk (~> 2.6)
+    i18n (1.14.7)
+      concurrent-ruby (~> 1.0)
+    iodine (0.7.58)
+    json (2.12.2)
+    language_server-protocol (3.17.0.5)
+    listen (3.9.0)
+      rb-fsevent (~> 0.10, >= 0.10.3)
+      rb-inotify (~> 0.9, >= 0.9.10)
+    logger (1.7.0)
+    method_source (1.1.0)
+    mini_portile2 (2.8.9)
+    mutex_m (0.3.0)
+    parallel (1.27.0)
+    parser (3.3.8.0)
+      ast (~> 2.4.1)
+      racc
+    prism (1.4.0)
+    pry (0.14.2)
+      coderay (~> 1.1)
+      method_source (~> 1.0)
+    racc (1.8.1)
+    rack (3.1.16)
+    rack-cors (3.0.0)
+      logger
+      rack (>= 3.0.14)
+    rack-proxy (0.7.7)
+      rack
+    rainbow (3.1.1)
+    rake (13.3.0)
+    rb-fsevent (0.11.2)
+    rb-inotify (0.11.1)
+      ffi (~> 1.0)
+    rbs (3.5.3)
+      logger
+    regexp_parser (2.10.0)
+    require-hooks (0.2.2)
+    roda (3.83.0)
+      rack
+    roda-vite (0.4.0)
+      vite_ruby-roda (~> 3.0)
+    rouge (4.5.1)
+    rubocop (1.71.2)
+      json (~> 2.3)
+      language_server-protocol (>= 3.17.0)
+      parallel (~> 1.10)
+      parser (>= 3.3.0.2)
+      rainbow (>= 2.2.2, < 4.0)
+      regexp_parser (>= 2.9.3, < 3.0)
+      rubocop-ast (>= 1.38.0, < 2.0)
+      ruby-progressbar (~> 1.7)
+      unicode-display_width (>= 2.4.0, < 4.0)
+    rubocop-ast (1.45.1)
+      parser (>= 3.3.7.2)
+      prism (~> 1.4)
+    ruby-lsp (0.26.1)
+      language_server-protocol (~> 3.17.0)
+      prism (>= 1.2, < 2.0)
+      rbs (>= 3, < 5)
+    ruby-progressbar (1.13.0)
+    sequel (5.96.0)
+      bigdecimal
+    sequel-annotate (1.7.0)
+      sequel (>= 4)
+    sqlite3 (2.7.3)
+      mini_portile2 (~> 2.8.0)
+    sqlite3 (2.7.3-x86_64-darwin)
+    tilt (2.4.0)
+    unicode-display_width (3.1.4)
+      unicode-emoji (~> 4.0, >= 4.0.4)
+    unicode-emoji (4.0.4)
+    vite_ruby (3.9.1)
+      dry-cli (>= 0.7, < 2)
+      logger (~> 1.6)
+      mutex_m
+      rack-proxy (~> 0.6, >= 0.6.1)
+      zeitwerk (~> 2.2)
+    vite_ruby-roda (3.9.2.3)
+      dry-cli (>= 0.7, < 2)
+      logger (~> 1.6)
+      mutex_m
+      rack-proxy (~> 0.6, >= 0.6.1)
+      zeitwerk (~> 2.2)
+    zeitwerk (2.7.3)
+
+PLATFORMS
+  ruby
+  x86_64-darwin-23
+
+DEPENDENCIES
+  better_errors
+  bundler
+  byebug
+  config
+  faker
+  freezolite
+  hot_reloader
+  iodine
+  pry
+  rack-cors
+  rake
+  roda
+  roda-vite
+  rubocop
+  ruby-lsp
+  sequel
+  sequel-annotate
+  sqlite3
+  tilt
+  vite_ruby
+  zeitwerk
+
+BUNDLED WITH
+   2.6.3

@@ -1,0 +1,8 @@
+.bundle/
+.vite/
+node_modules/
+public/**/*
+!/public/.keep
+tmp/**/*
+!/tmp/.keep
+pnpm-lock.yaml

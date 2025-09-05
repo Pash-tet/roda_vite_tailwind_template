@@ -1,0 +1,2 @@
+backend: bundle exec rake server
+vite: bin/vite dev

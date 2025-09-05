@@ -1,0 +1,10 @@
+Style/Documentation:
+  Enabled: false
+Style/FrozenStringLiteralComment:
+  Enabled: false
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+Style/QuotedSymbols:
+  EnforcedStyle: same_as_string_literals
+Layout/SpaceInsideHashLiteralBraces:
+  EnforcedStyle: no_space

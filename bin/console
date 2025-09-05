@@ -1,0 +1,13 @@
+require_relative "../config/application"
+
+begin
+  # $0 = 'pry'
+  require "pry"
+  require "awesome_print"
+  opts = Pry::CLI.parse_options
+  AwesomePrint.pry!
+  Pry::CLI.start(opts)
+rescue LoadError
+  require 'irb'
+  IRB.start(__FILE__)
+end
